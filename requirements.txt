@@ -1,0 +1,18 @@
+# Drone Swarm Navigation — Dependencies
+# Python 3.10+ recommended
+
+# Core RL
+stable-baselines3[extra]>=2.3.0
+gymnasium>=0.29.0
+
+# Multi-agent interface
+pettingzoo>=1.24.3
+supersuit>=3.9.3
+
+# Visualization & video
+pygame>=2.5.0
+opencv-python>=4.9.0
+
+# Utilities
+numpy>=1.26.0
+tensorboard>=2.16.0
